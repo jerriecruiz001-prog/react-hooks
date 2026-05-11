@@ -16,7 +16,7 @@ function Filter({
     >
       <input
         type="text"
-        placeholder="🔍 Search movie title..."
+        placeholder="Search movie title"
         value={searchTitle}
         onChange={(e) =>
           setSearchTitle(e.target.value)
@@ -26,7 +26,7 @@ function Filter({
 
       <input
         type="number"
-        placeholder="⭐ Exact rating"
+        placeholder="Search rating"
         value={searchRating}
         onChange={(e) =>
           setSearchRating(e.target.value)
@@ -44,7 +44,6 @@ const inputStyle = {
   backgroundColor: "#111827",
   color: "white",
   fontSize: "16px",
-  outline: "none",
 };
 
 export default Filter;
